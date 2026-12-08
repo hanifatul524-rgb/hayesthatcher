@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little World for You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="card">
+
+    <!-- PAGE 1: WELCOME -->
+    <section class="page" id="page1">
+
+        <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+        <div class="heart">♡</div>
+
+        <h1>Welcome to My Little World.</h1>
+
+        <p class="intro">
+            A little place filled with words,
+            feelings, and everything I want
+            you to know.
+        </p>
+
+        <button onclick="nextPage()">Enter My World</button>
+
+    </section>
+
+
+    <!-- PAGE 2: INTRODUCTION -->
+    <section class="page hidden" id="page2">
+
+        <p class="eyebrow">BEFORE YOU CONTINUE</p>
+        <div class="heart">♡</div>
+
+        <h1>A Little Introduction.</h1>
+
+        <div class="letter">
+
+            <p>Hi, Ndut.</p>
+
+            <p>
+                So, I made this little website
+                just for you. Nothing too fancy,
+                but every little part of it
+                carries something I want to share.
+            </p>
+
+            <p>
+                You can take your time exploring
+                everything here. I hope this little
+                surprise makes you feel appreciated.
+            </p>
+
+        </div>
+
+        <button onclick="nextPage()">Continue</button>
+
+    </section>
+
+
+    <!-- PAGE 3: ORIGINAL LOVE LETTER -->
+    <section class="page hidden" id="page3">
+
+        <p class="eyebrow">WORDS FROM MY HEART</p>
+        <div class="heart">♡</div>
+
+        <h1>For My Favorite.</h1>
+
+        <div class="letter">
+
+            <h2>Hi, Ndut.</h2>
+
+            <p>
+                First of all, I just want to say thank you.
+                Thank you for coming into my life and
+                making ordinary days feel a little more
+                special. I never expected that someone
+                could become this important to me.
+            </p>
+
+            <p>
+                Ndut, mungkin aku bukan orang yang paling
+                pandai menyampaikan perasaan. Kadang aku
+                bingung harus bilang apa, kadang juga ga
+                tahu bagaimana cara menunjukkan seberapa
+                berartinya seseorang buat aku. Aku mungkin
+                terlalu kaku buat kamu, apalagi kalau menyatakan
+                bagaimana perasaanku saat denganmu dan bagaimana
+                aku sangat mencintaimu.
+                But that doesn't mean I don't care.
+            </p>
+
+            <p>
+                Aku senang bisa mengenal kamu, mendengar
+                cerita-cerita kecilmu, bercanda bareng,
+                sampai menghabiskan waktu dengan hal-hal
+                sederhana. Aku senang ketika kamu datang untuk
+                cerita, bahkan saat kamu sedang rewel. Somehow,
+                knowing that you feel comfortable enough to
+                share those little things with me, knowing
+                that you see me as someone you can lean on,
+                means more to me than you probably realize.
+            </p>
+
+            <p>
+                I hope you never feel like you have to
+                pretend to be someone else around me.
+                You can be silly, quiet, talkative,
+                sleepy, or just be yourself.
+                I want you to feel comfortable being you.
+            </p>
+
+            <p>
+                Aku juga berharap kita bisa terus belajar
+                memahami satu sama lain. We don't have to
+                be perfect. There might be days when things
+                aren't easy, but I hope we can always make
+                room for honesty, patience, and understanding.
+            </p>
+
+            <p>
+                Thank you for every little thing you've
+                given me, ndut. For your time, your stories,
+                your affection, and simply for being here.
+                I appreciate more than I probably say.
+            </p>
+
+            <p>
+                So, please take care of yourself, okay?
+                Jangan lupa makan, istirahat yang cukup,
+                and don't be too hard on yourself.
+                You deserve good things too.
+            </p>
+
+            <p>
+                I'm looking forward to more days with you,
+                more silly conversations, more memories,
+                and more little moments that we'll remember.
+            </p>
+
+            <p>
+                I'm really glad it's you.
+                Always remember that you have someone
+                who appreciates having you around.
+            </p>
+
+            <p class="signature">
+                With lots of love,<br>
+                Your Hayii. 
+            </p>
+
+        </div>
+
+        <button onclick="nextPage()">There's More</button>
+
+    </section>
+
+
+    <!-- PAGE 4: OPEN WHEN -->
+    <section class="page hidden" id="page4">
+
+        <p class="eyebrow">A LITTLE REMINDER</p>
+
+        <h1>Open When...</h1>
+
+        <p class="intro">
+            Choose an envelope. There's a little
+            message waiting for you.
+        </p>
+
+        <div class="envelope-list">
+
+            <button onclick="revealMessage(1)">
+                ✉ When you miss me
+            </button>
+
+            <p id="message1" class="hidden letter">
+                Even when we're not talking,
+                I hope you know that you're
+                someone I think about.
+                Sending you lots of love, sayang. 
+            </p>
+
+            <button onclick="revealMessage(2)">
+                ✉ When you're tired
+            </button>
+
+            <p id="message2" class="hidden letter">
+                Take a little break, okay?
+                You don't have to do everything
+                perfectly. I'm proud of you
+                for trying.
+            </p>
+
+            <button onclick="revealMessage(3)">
+                ✉ When you need love
+            </button>
+
+            <p id="message3" class="hidden letter">
+                Here's your reminder:
+                you're appreciated, you're important,
+                and you're loved.
+                Never forget that. 
+            </p>
+
+        </div>
+
+        <button onclick="nextPage()">Next Page</button>
+
+    </section>
+
+
+    <!-- PAGE 5: REASONS -->
+    <section class="page hidden" id="page5">
+
+        <p class="eyebrow">LITTLE THINGS I NOTICE</p>
+
+        <h1>Things I Adore About You.</h1>
+
+        <p class="intro">
+            Click each card to discover a little reason.
+        </p>
+
+        <div class="reason-list">
+
+            <button onclick="revealMessage(4)">
+                01. Your little habits 
+            </button>
+
+            <p id="message4" class="hidden letter">
+                I adore even the smallest things
+                you do, especially the things
+                you probably don't notice yourself.
+            </p>
+
+            <button onclick="revealMessage(5)">
+                02. Your affection 
+            </button>
+
+            <p id="message5" class="hidden letter">
+                The way you show your affection
+                always makes my days a little warmer.
+            </p>
+
+            <button onclick="revealMessage(6)">
+                03. Just being you 
+            </button>
+
+            <p id="message6" class="hidden letter">
+                I don't need you to be anyone else.
+                Being yourself is already enough.
+            </p>
+
+        </div>
+
+        <button onclick="nextPage()">Keep Going</button>
+
+    </section>
+
+
+    <!-- PAGE 6: MUSIC -->
+    <section class="page hidden" id="page6">
+
+        <p class="eyebrow">A SONG FOR YOU</p>
+
+        <div class="heart">♫</div>
+
+        <h1>Our Little Melody.</h1>
+
+        <p class="intro">
+            Some songs remind me of you.
+            So here's a little space for our song.
+        </p>
+
+        <div class="music-player">
+
+            <div class="music-cover">♫</div>
+
+            <h2>A Song For My Favorite</h2>
+
+            <p>Made with love ♡</p>
+
+            <audio id="ourSong" src="music/song.mp3" controls></audio>
+
+            <button onclick="toggleMusic()" id="musicButton">
+                ▶ Play Music
+            </button>
+
+        </div>
+
+        <button onclick="nextPage()">Almost There</button>
+
+    </section>
+
+
+    <!-- PAGE 7: FINAL -->
+    <section class="page hidden" id="page7">
+
+        <p class="eyebrow">ONE LAST THING</p>
+
+        <div class="heart">♥</div>
+
+        <h1>I'm Really Glad It's You.</h1>
+
+        <div class="letter">
+
+            <p>
+                Ndut, thank you for being part
+                of my days.
+            </p>
+
+            <p>
+                I hope we get to create more
+                memories, share more stories,
+                and enjoy more ordinary days together.
+            </p>
+
+            <p>
+                Whatever tomorrow brings,
+                I hope we keep choosing to
+                understand and appreciate each other.
+            </p>
+
+            <p>
+                This little website may end here,
+                but there's still so much more
+                I want to share with you.
+            </p>
+
+            <p class="signature">
+                Always with love,<br>
+                Your Hayii. 
+            </p>
+
+        </div>
+
+        <button onclick="goToFirstPage()">
+            Read It Again 
+        </button>
+
+    </section>
+
+
+    <!-- NAVIGATION -->
+    <div class="navigation">
+
+        <button id="prevButton" onclick="prevPage()">
+            ← Back
+        </button>
+
+        <span id="pageNumber">01 / 07</span>
+
+        <button id="nextButton" onclick="nextPage()">
+            Next →
+        </button>
+
+    </div>
+
+    <p class="footer">MADE WITH LOVE. JUST FOR YOU</p>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
